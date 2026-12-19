@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: smodels
-  version: "3.2.1"
+  version: "3.3.0"
   python_min: "3.10"
 
 package:
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/s/smodels/smodels-${{ version }}.tar.gz
-  sha256: 31ad5f5801592a7bb6b09ae3135337ccf85cb5e1a9101e136d752d77273ea4fa
+  sha256: 2f5ca1dc5d07144720ccca36117905cc1f9ba2ae3b8a90f2178daf07acb4ff39
 
 build:
   number: 0
@@ -42,6 +42,7 @@ requirements:
     - jsonschema >=3.2.0
     - onnx >=1.10.0
     - onnxruntime >=1.20.0
+    - hep_olll >= 0.1.2
 
 tests:
   - python:
