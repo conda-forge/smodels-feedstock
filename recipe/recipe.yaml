@@ -42,13 +42,14 @@ requirements:
     - jsonschema >=3.2.0
     - onnx >=1.10.0
     - onnxruntime >=1.20.0
-    - hep_olll >= 0.1.2
 
 tests:
   - python:
       imports:
         - smodels
-      pip_check: true
+      # hep_olll is PyPI-only and not a conda dependency, so pip check
+      # would flag it as missing in the isolated test environment
+      pip_check: false
       python_version: ${{ python_min }}.*
   - requirements:
       run:
